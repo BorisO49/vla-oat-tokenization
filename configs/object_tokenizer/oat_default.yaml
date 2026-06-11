@@ -1,0 +1,6 @@
+object_tokenizer:
+  enabled: true
+  num_object_tokens: 7
+  agent_grid_size: 3
+  mask_extractor: dummy
+  agent_extractor: heuristic

@@ -1,0 +1,8 @@
+policy:
+  name: pi0
+  use_object_tokenizer: true
+
+training:
+  method: behavior_cloning
+  batch_size: 32
+  learning_rate: 0.0001
